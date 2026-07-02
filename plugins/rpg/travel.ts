@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / TRAVEL ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+const PLACES:any={town:{name:'Elynn Town',level:1,cost:0},forest:{name:'Whispering Forest',level:3,cost:50},desert:{name:'Ashen Desert',level:8,cost:120},harbor:{name:'Moon Harbor',level:12,cost:180},citadel:{name:'Sky Citadel',level:20,cost:400}}
+const plugin:PluginDef={command:'travel',aliases:['perjalanan'],description:'𝗯𝗲𝗿𝗽𝗶𝗻𝗱𝗮𝗵 𝗹𝗼𝗸𝗮𝘀𝗶 𝘂𝗻𝘁𝘂𝗸 𝘃𝗮𝗿𝗶𝗮𝘀𝗶 𝗮𝗸𝘁𝗶𝘃𝗶𝘁𝗮𝘀 𝗥𝗣𝗚',emoji:'🚂',category:'rpg',requiresRpgEnabled:true,
+async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),key=String(ctx.args[0]||'').toLowerCase();if(PLACES[key]){const p=PLACES[key];if((u.level||1)<p.level)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʙᴜᴛᴜʜ ʟᴇᴠᴇʟ ${p.level}.`,ctx.msg);if((u.gold||0)<p.cost)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʙɪᴀʏᴀ ᴘᴇʀᴊᴀʟᴀɴᴀɴ ${p.cost} ɢᴏʟᴅ.`,ctx.msg);if(u.location===p.name)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴋᴀᴍᴜ ꜱᴜᴅᴀʜ ʙᴇʀᴀᴅᴀ ᴅɪ ʟᴏᴋᴀꜱɪ ɪᴛᴜ.',ctx.msg);await ctx.addGold(jid,-p.cost);await ctx.updateUser(jid,{location:p.name});return ctx.reply(ctx.sock,ctx.jid,`> 🚂 ᴛɪʙᴀ ᴅɪ *${p.name}*. ʙɪᴀʏᴀ ${p.cost} ɢᴏʟᴅ.`,ctx.msg)}const btn=new Button(ctx.sock);btn.setTitle('🚂 𝗧𝗥𝗔𝗩𝗘𝗟 𝗠𝗔𝗣').setBody(`ʟᴏᴋᴀꜱɪ ꜱᴀᴀᴛ ɪɴɪ: *${u.location||'ᴇʟʏɴɴ ᴛᴏᴡɴ'}*`).setFooter(ctx.config.botName).addSelection('𝗣𝗶𝗹𝗶𝗵 𝘁𝘂𝗷𝘂𝗮𝗻').makeSection('𝗪𝗢𝗥𝗟𝗗 𝗠𝗔𝗣','𝗧𝗨𝗝𝗨𝗔𝗡');for(const [id,p] of Object.entries(PLACES) as any)btn.makeRow('',p.name,`𝗟𝘃.${p.level} · ${p.cost} 𝗚𝗼𝗹𝗱`,`${ctx.prefix}travel ${id}`);await btn.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

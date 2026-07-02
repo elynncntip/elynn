@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / ALCHEMY ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+import { spendResource, addItem } from '../../database/rpg.js'
+const RECIPES:any={potion_hp:{name:'HP Potion',herbs:4,gold:35,qty:1},elixir_exp:{name:'EXP Elixir',herbs:8,gold:90,qty:1},antidote:{name:'Antidote',herbs:3,gold:20,qty:2}}
+const plugin:PluginDef={command:'alchemy',aliases:['racik'],description:'𝗺𝗲𝗿𝗮𝗰𝗶𝗸 𝗽𝗼𝘁𝗶𝗼𝗻 𝗱𝗮𝗿𝗶 𝗵𝗲𝗿𝗯𝘀',emoji:'⚗️',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),id=String(ctx.args[0]||'').toLowerCase(),r=RECIPES[id];if(r){if(Number(u.resources?.herbs||0)<r.herbs||(u.gold||0)<r.gold)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʙᴜᴛᴜʜ ʜᴇʀʙꜱ ${r.herbs} ᴅᴀɴ ${r.gold} ɢᴏʟᴅ.`,ctx.msg);spendResource(jid,'herbs',r.herbs);await ctx.addGold(jid,-r.gold);addItem(jid,id,r.qty);const lv=Number(u.professions?.alchemy||1);await ctx.updateUser(jid,{professions:{...(u.professions||{}),alchemy:lv+1}});return ctx.reply(ctx.sock,ctx.jid,`> ⚗️ ʙᴇʀʜᴀꜱɪʟ ᴍᴇʀᴀᴄɪᴋ *${r.name}* ×${r.qty}.`,ctx.msg)}const btn=new Button(ctx.sock);btn.setTitle('⚗️ 𝗔𝗟𝗖𝗛𝗘𝗠𝗬').setBody(`ʜᴇʀʙꜱ: *${u.resources?.herbs||0}* · ɢᴏʟᴅ: *${u.gold||0}*`).setFooter(ctx.config.botName).addSelection('𝗣𝗶𝗹𝗶𝗵 𝗳𝗼𝗿𝗺𝘂𝗹𝗮').makeSection('𝗙𝗢𝗥𝗠𝗨𝗟𝗔','𝗔𝗟𝗖𝗛𝗘𝗠𝗬');for(const [key,x] of Object.entries(RECIPES) as any)btn.makeRow('',x.name,`𝗛𝗲𝗿𝗯𝘀 ${x.herbs} · ${x.gold} 𝗚𝗼𝗹𝗱`,`${ctx.prefix}alchemy ${key}`);await btn.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

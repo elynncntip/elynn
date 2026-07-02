@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cektoxic",
+  "aliases": [
+    "toxic",
+    "cektoxicity"
+  ],
+  "description": "Cek tingkat toxic lu atau member yang ditag",
+  "emoji": "☣️",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Toxic",
+  "selfTemplate": "☣️ Cek Toxic\nLevel toxic lu {score}%.\n{comment}",
+  "targetTemplate": "☣️ Cek Toxic\nLevel toxic @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Lu surprisingly sehat buat lingkungan sekitar.",
+        "Green vibes, orang aman ngobrol sama lu."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Sedikit nyebelin, tapi masih manusiawi.",
+        "Toxicnya cuma seasoning tipis."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Kadang nyelekit, tapi masih bisa minta maaf.",
+        "Mulut lu suka lepas, niatnya belum tentu jahat."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Toxic moderat, group chat perlu sedikit armor.",
+        "Lu sering bercanda di batas aman yang tipis."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Half wholesome, half chaos.",
+        "Orang sayang lu tapi juga sering capek."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Toxic lu mulai punya jadwal rutin.",
+        "Sarkas lu kadang lebih tajam dari kondisi."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Warning sign mulai kelihatan jelas.",
+        "Lu bisa bikin obrolan damai jadi debat nasional."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Toxic parah, orang butuh recovery habis ngobrol.",
+        "Vibes lu kadang kayak komentar netizen jam dua pagi."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Hazard level tinggi, perlu label peringatan.",
+        "Lu masuk chat, kedamaian langsung logout."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Radioaktif banget, server aja pengen mute lu.",
+        "Ini bukan toxic lagi, ini environmental disaster."
+      ]
+    }
+  ]
+}

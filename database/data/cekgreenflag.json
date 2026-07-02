@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekgreenflag",
+  "aliases": [
+    "greenflag",
+    "cekgreen"
+  ],
+  "description": "Cek seberapa green flag lu atau member yang ditag",
+  "emoji": "💚",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Green Flag",
+  "selfTemplate": "💚 Cek Green Flag\nLevel green flag lu {score}%.\n{comment}",
+  "targetTemplate": "💚 Cek Green Flag\nLevel green flag @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Green flag lu masih belum tumbuh.",
+        "Perlu banyak update attitude dulu."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada niat baik, execution-nya suka random.",
+        "Masih belajar jadi manusia nyaman."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan decent, cuma kadang bikin orang bingung.",
+        "Ada sisi sehat yang mulai kelihatan."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Cukup aman buat diajak dekat.",
+        "Lu punya basic respect yang proper."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Green flag moderat, masih ada ruang upgrade.",
+        "Orang bisa nyaman asal komunikasi jelas."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Lu termasuk orang yang cukup emotionally safe.",
+        "Vibes sehat lu mulai konsisten."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Green flag kuat, boundaries dan respect jalan.",
+        "Orang beruntung kalau dapat versi serius lu."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Healthy relationship material banget.",
+        "Lu ngerti komunikasi tanpa main tebak-tebakan."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Green flag premium, langka di market sekarang.",
+        "Lu bikin orang merasa didengar dan dihargai."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Lu literally hutan lindung green flag.",
+        "Emotional maturity lu bikin standar orang naik."
+      ]
+    }
+  ]
+}

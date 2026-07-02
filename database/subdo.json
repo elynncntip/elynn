@@ -1,0 +1,13 @@
+{
+  "domains": [],
+  "schemaExample": {
+    "domain": "example.com",
+    "zoneId": "cloudflare-zone-id",
+    "apiToken": "recommended-api-token",
+    "apiEmail": "only-for-legacy-global-key",
+    "globalApiKey": "legacy-global-api-key",
+    "proxied": false,
+    "ttl": 1,
+    "records": []
+  }
+}

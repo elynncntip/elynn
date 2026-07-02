@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekcantik",
+  "aliases": [
+    "cantik",
+    "cekcantikku"
+  ],
+  "description": "Cek persentase kecantikan lu atau member yang ditag",
+  "emoji": "✨",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Cantik",
+  "selfTemplate": "✨ Cek Cantik\nLevel cantik lu {score}%.\n{comment}",
+  "targetTemplate": "✨ Cek Cantik\nLevel cantik @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Bestie, mungkin kamera lu lagi ga support vision.",
+        "Cantiknya masih hidden feature, belum kebuka."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada hint cantik, cuma lagi low battery.",
+        "Vibesnya belum full, coba senyum dulu deh."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan cute, tinggal glow up dikit biar makin valid.",
+        "Basicnya udah ada, styling bakal ngangkat banget."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Cantik versi effortless, santai tapi masuk.",
+        "Udah enak dilihat, ga perlu overthinking."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Pretty vibes detected, makin dilihat makin oke.",
+        "Cantiknya clean, ga maksa tapi dapet."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Oke ini udah pretty privilege starter pack.",
+        "Senyum lu bisa bikin mood orang auto naik."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Cantik lu mulai bikin orang salah fokus.",
+        "Aura princess-nya lowkey kuat banget."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Ini mah face card konsisten, ga kenal jam jelek.",
+        "Visual lu beneran bikin timeline lebih sehat."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Cantik banget, bestie. Kamera cuma formalitas.",
+        "Lu punya aura yang bikin orang auto insecure tipis."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Ini bukan cantik biasa, ini beauty emergency.",
+        "Face card infinite, literally terlalu powerful."
+      ]
+    }
+  ]
+}

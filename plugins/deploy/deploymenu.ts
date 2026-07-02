@@ -1,0 +1,5 @@
+//---------------------[ PLUGIN: DEPLOY / DEPLOYMENU ] -----------------------\\
+import type { PluginDef,PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+const plugin:PluginDef={command:'deploymenu',description:'Menu deployment website',emoji:'🚀',category:'deploy',async run(ctx:PluginCtx){const b=new Button(ctx.sock);b.setTitle('DEPLOY MENU');b.setBody('Deploy website ZIP/HTML ke Vercel atau Netlify. Satu project per user; update unlimited.');b.setFooter('Reply file pada command deploy/update.');b.addSelection('Pilih command').makeSection('USER').makeRow('CREATE','Deploy','Reply ZIP/HTML lalu pilih provider',`${ctx.prefix}deploy`).makeRow('UPDATE','Update Deploy','Reply ZIP/HTML untuk update',`${ctx.prefix}updatedeploy`).makeRow('DOMAIN','Custom Domain','Tambahkan domain sendiri',`${ctx.prefix}customdomain`).makeSection('OWNER').makeRow('LIST','List Deploy','Daftar semua project',`${ctx.prefix}listdeploy`).makeRow('STATS','Stats Deploy','Statistik project',`${ctx.prefix}statsdeploy`).makeRow('DELETE','Delete Deploy','Hapus project',`${ctx.prefix}deldeploy`);await b.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

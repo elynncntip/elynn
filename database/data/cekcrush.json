@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekcrush",
+  "aliases": [
+    "crush",
+    "cekgebetan"
+  ],
+  "description": "Cek peluang crush atau gebetan suka balik sama lu",
+  "emoji": "💌",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Crush",
+  "selfTemplate": "💌 Cek Crush\nPeluang crush suka balik sama lu {score}%.\n{comment}",
+  "targetTemplate": "💌 Cek Crush\nPeluang crush suka balik sama @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Bestie, mungkin dia cuma ramah.",
+        "Jangan delulu dulu, datanya belum support."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada kemungkinan kecil, tapi jangan bikin fanfic.",
+        "Sinyalnya tipis banget, tetap chill."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Dia mungkin notice, belum tentu suka.",
+        "Peluang ada, tapi butuh interaksi real."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Lumayan promising, coba ngobrol lebih natural.",
+        "Ada chemistry kecil yang bisa berkembang."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Fifty-fifty, jangan ghosting kesempatan sendiri.",
+        "Dia kelihatan cukup nyaman sama lu."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Chance-nya bagus, mungkin dia nunggu kode jelas.",
+        "Coba kasih hint yang ga terlalu cryptic."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Crush lu kemungkinan punya soft spot buat lu.",
+        "Chemistry-nya mulai susah dibilang kebetulan."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Dia kayaknya beneran interested, no cap.",
+        "Tinggal salah satu berani bikin langkah."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Peluangnya tinggi banget, circle juga mungkin udah tahu.",
+        "Ini bukan delulu lagi, sinyalnya real."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Dia suka balik, tinggal jangan sabotase diri sendiri.",
+        "Romance arc lu udah greenlit."
+      ]
+    }
+  ]
+}

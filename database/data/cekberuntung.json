@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "command": "cekberuntung",
+  "aliases": [
+    "hoki",
+    "beruntung",
+    "cekhoki"
+  ],
+  "description": "Cek tingkat keberuntungan lu atau member yang ditag",
+  "emoji": "🍀",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Hoki",
+  "selfTemplate": "🍀 Cek Hoki\nLevel hoki lu {score}%.\n{comment}",
+  "targetTemplate": "🍀 Cek Hoki\nLevel hoki @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Hari ini jangan terlalu percaya random chance.",
+        "Hoki lu lagi maintenance."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada keberuntungan kecil, jangan langsung all in.",
+        "Semesta cuma kasih bonus receh dulu."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan hoki buat hal-hal sederhana.",
+        "Chance lu ga jelek, tapi tetap pakai otak."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Hoki moderat, kemungkinan dapat parkir enak.",
+        "Semesta cukup friendly sama lu hari ini."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Fifty-fifty tapi vibesnya positif.",
+        "Coba peluang kecil, siapa tahu masuk."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Hoki lu lumayan tinggi, timing sering pas.",
+        "Ada chance kabar baik datang random."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Lucky energy kuat, kesempatan gampang nyangkut.",
+        "Semesta kayaknya lagi ngefans sama lu."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Hoki banget, salah jalan aja bisa ketemu peluang.",
+        "Random event sering berpihak ke lu."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Fortune favorite, hampir semua timing lu cakep.",
+        "Lu punya plot armor yang lumayan tebal."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Hoki maksimal, gacha hidup lu rate up terus.",
+        "Semesta literally kasih lu VIP access."
+      ]
+    }
+  ]
+}

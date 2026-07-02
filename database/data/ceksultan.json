@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "ceksultan",
+  "aliases": [
+    "sultan",
+    "cekkesultanan"
+  ],
+  "description": "Cek seberapa sultan vibes lu atau member yang ditag",
+  "emoji": "👑",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Sultan",
+  "selfTemplate": "👑 Cek Sultan\nLevel sultan lu {score}%.\n{comment}",
+  "targetTemplate": "👑 Cek Sultan\nLevel sultan @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Tahta lu masih kursi plastik, bro.",
+        "Kerajaan lu baru sebatas grup keluarga."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada aura bangsawan, tapi paket hemat.",
+        "Mahkota lu masih versi trial."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Sultan kecil-kecilan, cukup buat flex minuman.",
+        "Lu punya royal vibes pas tanggal muda."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Lumayan berkelas, walau kadang promo hunter.",
+        "Kerajaan lu mulai punya pemasukan."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Sultan middle tier, traktir masih pakai kalkulasi.",
+        "Aura tajir lu cukup believable."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Udah cocok dipanggil yang mulia pas weekend.",
+        "Royal energy lu mulai konsisten."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Sultan lokal, tongkrongan lumayan bergantung sama lu.",
+        "Lu punya vibe orang yang selalu ada dana cadangan."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Kerajaan lu stabil dan rakyat cukup sejahtera.",
+        "Lu tinggal butuh singgasana biar lengkap."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Sultan elite, keputusan checkout cuma sepersekian detik.",
+        "Dompet lu punya authority sendiri."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Yang mulia, bank menunggu titah lu.",
+        "Ini mah level kerajaan, bukan sekadar sultan."
+      ]
+    }
+  ]
+}

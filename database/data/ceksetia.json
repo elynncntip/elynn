@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "ceksetia",
+  "aliases": [
+    "setia",
+    "cekloyal"
+  ],
+  "description": "Cek tingkat kesetiaan lu atau member yang ditag",
+  "emoji": "🤝",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Setia",
+  "selfTemplate": "🤝 Cek Setia\nLevel setia lu {score}%.\n{comment}",
+  "targetTemplate": "🤝 Cek Setia\nLevel setia @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Red alert, lu gampang banget pindah server.",
+        "Komitmen lu kayak free trial, cepat expired."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Masih suka tergoda promo baru.",
+        "Setianya ada, cuma gampang distracted."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan, asal ga ada yang lebih seru.",
+        "Lu bisa setia kalau situasinya nyaman."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Cukup reliable, walau kadang butuh reminder.",
+        "Komitmen lu udah lumayan proper."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Setia versi realistis, ga lebay tapi ada.",
+        "Orang bisa cukup percaya sama lu."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Lu tipe yang stay kalau udah yakin.",
+        "Kesetiaan lu solid, ga cuma omongan."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Reliable banget, susah digoyang recehan.",
+        "Lu bukan tipe yang gampang pindah hati."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Setia parah, orang aman nitip perasaan.",
+        "Komitmen lu udah level premium."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Loyalty lu bikin orang lain keliatan amatir.",
+        "Sekali pilih, lu beneran stay."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Lu definisi ride or die, no debat.",
+        "Kesetiaan lu terlalu kuat buat dunia yang labil."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: RPG / ARENA ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+const plugin:PluginDef={command:'arena',aliases:['ranked'],description:'𝗽𝗲𝗿𝘁𝗮𝗿𝘂𝗻𝗴𝗮𝗻 𝗿𝗮𝗻𝗸𝗲𝗱 𝗺𝗲𝗹𝗮𝘄𝗮𝗻 𝗡𝗣𝗖 𝗮𝗿𝗲𝗻𝗮',emoji:'🏟️',category:'rpg',requiresRpgEnabled:true,
+async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),rem=10*60_000-(now-(u.lastArena||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ᴀʀᴇɴᴀ ʟᴀɢɪ ᴅᴀʟᴀᴍ ${Math.ceil(rem/60000)} ᴍᴇɴɪᴛ.`,ctx.msg);const rating=u.arenaRating||1000,npc=rating+Math.floor(Math.random()*161)-80,power=(u.atk||10)*2+(u.def||5)+(u.level||1)*3+Math.random()*100,threshold=80+npc/8,win=power>threshold,change=win?18+Math.floor(Math.random()*13):-(12+Math.floor(Math.random()*11));await ctx.updateUser(jid,{lastArena:now,arenaRating:Math.max(0,rating+change),...(win?{wins:(u.wins||0)+1}:{losses:(u.losses||0)+1})});if(win){await ctx.addGold(jid,90);await ctx.addExp(jid,30)}await ctx.reply(ctx.sock,ctx.jid,`*🏟️ ᴀʀᴇɴᴀ ${win?'ᴠɪᴄᴛᴏʀʏ':'ᴅᴇꜰᴇᴀᴛ'}*\nʀᴀᴛɪɴɢ: *${rating} → ${Math.max(0,rating+change)}* (${change>0?'+':''}${change})${win?'\n+30 ᴇxᴘ · +90 ɢᴏʟᴅ':''}`,ctx.msg)}}
+export default plugin

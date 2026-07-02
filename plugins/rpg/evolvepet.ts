@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: RPG / EVOLVEPET ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { removeItem } from '../../database/rpg.js'
+const plugin:PluginDef={command:'evolvepet',aliases:['petevolve'],description:'𝗺𝗲𝗻𝗴𝗲𝘃𝗼𝗹𝘂𝘀𝗶 𝗽𝗲𝘁 𝗹𝗲𝘃𝗲𝗹 𝘁𝗶𝗻𝗴𝗴𝗶',emoji:'🧬',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),id=String(ctx.args[0]||u.activePet||''),pets=[...(u.pets||[])],index=pets.findIndex((p:any)=>p.id===id);if(index<0)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴘᴇᴛ ᴛɪᴅᴀᴋ ᴅɪᴛᴇᴍᴜᴋᴀɴ.',ctx.msg);const p={...pets[index]};if(p.evolved)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴘᴇᴛ ꜱᴜᴅᴀʜ ʙᴇʀᴇᴠᴏʟᴜꜱɪ.',ctx.msg);if(Number(p.level||1)<10)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴘᴇᴛ ʜᴀʀᴜꜱ ʟᴇᴠᴇʟ 10.',ctx.msg);if(!removeItem(jid,'evolution_stone',1)){if((u.gold||0)<1500)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ʙᴜᴛᴜʜ ᴇᴠᴏʟᴜᴛɪᴏɴ_ꜱᴛᴏɴᴇ ᴀᴛᴀᴜ 1500 ɢᴏʟᴅ.',ctx.msg);await ctx.addGold(jid,-1500)}p.evolved=true;p.name=`Ascended ${p.name}`;p.power=Math.round(Number(p.power||0)*1.65);pets[index]=p;await ctx.updateUser(jid,{pets});return ctx.reply(ctx.sock,ctx.jid,`> 🧬 *${p.name}* ʙᴇʀᴇᴠᴏʟᴜꜱɪ. ᴘᴏᴡᴇʀ ᴍᴇɴᴊᴀᴅɪ ${p.power}.`,ctx.msg)}}
+export default plugin

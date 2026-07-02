@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "ceksigma",
+  "aliases": [
+    "sigma",
+    "cekalfa"
+  ],
+  "description": "Cek seberapa sigma vibes lu atau member yang ditag",
+  "emoji": "🐺",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Sigma",
+  "selfTemplate": "🐺 Cek Sigma\nLevel sigma lu {score}%.\n{comment}",
+  "targetTemplate": "🐺 Cek Sigma\nLevel sigma @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Sigma lu cuma dari video edit sejauh ini.",
+        "Lone wolf-nya lebih ke nyasar dari rombongan."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada sedikit cool, tapi masih gampang panik.",
+        "Sigma tipis, jangan kebanyakan pose."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan mandiri, cuma kadang butuh validasi.",
+        "Ada wolf energy kecil di dalam lu."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Sigma moderat, bisa jalan sendiri tanpa drama.",
+        "Lu cukup tenang waktu orang lain ribut."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Independent vibes mulai proper.",
+        "Lu ga gampang kebawa arus, nice."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Sigma energy solid, fokus lu lumayan kuat.",
+        "Lu bisa diem tanpa kehilangan presence."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Lone wolf mode valid, tapi masih social aware.",
+        "Disiplin lu bikin orang respect."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Sigma parah, lu jalan sendiri dan tetap menang.",
+        "Cool-headed energy lu kuat banget."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Alpha edit mulai cocok pakai muka lu.",
+        "Lu punya silent confidence yang susah ditiru."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Sigma final boss, soundtrack muncul pas lu jalan.",
+        "Lu literally main character di edit 4K."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: DEPLOY / STATSDEPLOY ] -----------------------\\
+import type { PluginDef,PluginCtx } from '../../src/pluginTypes.ts'
+import { getDeployment } from '../../database/deployTracker.js'
+import { getDeploymentStats } from '../../lib/deployService.js'
+const plugin:PluginDef={command:'statsdeploy',description:'Statistik dan status deployment project',emoji:'📊',category:'deploy',isOwner:true,async run(ctx:PluginCtx){const q=ctx.text.trim();if(!q)return ctx.reply(ctx.sock,ctx.jid,`> Format: \`${ctx.prefix}statsdeploy <id_atau_nama>\``,ctx.msg);const record=getDeployment(q);if(!record)throw new Error('Project tidak ditemukan');const s=await getDeploymentStats(record),latest=s.latest||{};await ctx.reply(ctx.sock,ctx.jid,[`*DEPLOY STATS*`,`Project: ${record.projectName}`,`Provider: ${record.provider}`,`URL: ${record.url}`,`Deployment terakhir: ${latest.createdAt||latest.created_at||latest.created||'-'}`,`Status: ${latest.readyState||latest.state||latest.status||'-'}`,`Deployment terambil: ${s.totalDeployments}`,`Page views: ${s.pageViews??'tidak tersedia'}`,`Bandwidth: ${s.bandwidth??'tidak tersedia'}`,`Catatan: ${s.note}`].join('\n'),ctx.msg)}}
+export default plugin

@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / MINING ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { addResource } from '../../database/rpg.js'
+const sleep=(ms:number)=>new Promise(r=>setTimeout(r,ms))
+const ORES=[{id:'ore',name:'Besi',min:2,max:6,chance:.72},{id:'ore',name:'Perak',min:4,max:8,chance:.22},{id:'ore',name:'Mithril',min:8,max:12,chance:.06}]
+const plugin:PluginDef={command:'mining',aliases:['mine'],description:'𝗺𝗲𝗻𝗮𝗺𝗯𝗮𝗻𝗴 𝗼𝗿𝗲 𝘂𝗻𝘁𝘂𝗸 𝗰𝗿𝗮𝗳𝘁𝗶𝗻𝗴 𝗱𝗮𝗻 𝗳𝗼𝗿𝗴𝗲',emoji:'⛏️',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),cd=3*60_000,rem=cd-(now-(u.lastMine||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ᴛᴀᴍʙᴀɴɢ ᴘᴜʟɪʜ ᴅᴀʟᴀᴍ ${Math.ceil(rem/1000)} ᴅᴇᴛɪᴋ.`,ctx.msg);if((u.hp||0)<10)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʜᴘ ᴍɪɴɪᴍᴀʟ 10. ɢᴜɴᴀᴋᴀɴ \`${ctx.prefix}heal\`.`,ctx.msg);const sent=await ctx.sock.sendMessage(ctx.jid,{text:'⛏️ ᴍᴇᴍᴀꜱᴜᴋɪ ʟᴏʀᴏɴɢ ᴛᴀᴍʙᴀɴɢ...'},{quoted:ctx.msg});await sleep(700);await ctx.sock.sendMessage(ctx.jid,{text:'🪨 ᴍᴇᴍᴇᴄᴀʜ ʙᴀᴛᴜ ᴋᴇʀᴀꜱ...',edit:sent.key});await sleep(700);const roll=Math.random();let pick=ORES[0],sum=0;for(const x of ORES){sum+=x.chance;if(roll<=sum){pick=x;break}}const prof=Number(u.professions?.mining||1),qty=Math.floor(Math.random()*(pick.max-pick.min+1))+pick.min+Math.floor(prof/5),total=addResource(jid,'ore',qty),professions={...(u.professions||{}),mining:prof+1};await ctx.updateUser(jid,{lastMine:now,professions});await ctx.addExp(jid,8+qty);await ctx.sock.sendMessage(ctx.jid,{text:`✅ ᴍᴇɴᴇᴍᴜᴋᴀɴ *${pick.name}* ×${qty}\nᴏʀᴇ ꜱᴇᴋᴀʀᴀɴɢ: *${total}* · ᴍɪɴɪɴɢ ʟᴠ.${professions.mining}`,edit:sent.key})}}
+export default plugin

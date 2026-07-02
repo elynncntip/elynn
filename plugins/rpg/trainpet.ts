@@ -1,0 +1,5 @@
+//---------------------[ PLUGIN: RPG / TRAINPET ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+const plugin:PluginDef={command:'trainpet',aliases:['pettrain'],description:'𝗺𝗲𝗹𝗮𝘁𝗶𝗵 𝗽𝗲𝘁 𝗮𝗸𝘁𝗶𝗳 𝗱𝗲𝗻𝗴𝗮𝗻 𝗯𝗶𝗮𝘆𝗮 𝗚𝗼𝗹𝗱',emoji:'🏋️',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),id=String(ctx.args[0]||u.activePet||''),pets=[...(u.pets||[])],i=pets.findIndex((p:any)=>p.id===id);if(i<0)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴘᴇᴛ ᴛɪᴅᴀᴋ ᴅɪᴛᴇᴍᴜᴋᴀɴ.',ctx.msg);const p={...pets[i]},cost=80+Number(p.level||1)*25;if((u.gold||0)<cost)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʙᴜᴛᴜʜ ${cost} ɢᴏʟᴅ.`,ctx.msg);await ctx.addGold(jid,-cost);const gain=12+Math.floor(Math.random()*10),need=Number(p.level||1)*30;p.exp=Number(p.exp||0)+gain;if(p.exp>=need){p.exp-=need;p.level=Number(p.level||1)+1;p.power=Number(p.power||0)+5}p.hunger=Math.max(0,Number(p.hunger??100)-10);pets[i]=p;await ctx.updateUser(jid,{pets});return ctx.reply(ctx.sock,ctx.jid,`> 🏋️ ${p.name} ʙᴇʀʟᴀᴛɪʜ: +${gain} ᴇxᴘ · ʟᴠ.${p.level} · ᴘᴏᴡᴇʀ ${p.power}.`,ctx.msg)}}
+export default plugin

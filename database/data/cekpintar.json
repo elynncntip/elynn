@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "command": "cekpintar",
+  "aliases": [
+    "pintar",
+    "pinter",
+    "cekpinter"
+  ],
+  "description": "Cek tingkat kepintaran lu atau member yang ditag",
+  "emoji": "🧠",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Pintar",
+  "selfTemplate": "🧠 Cek Pintar\nLevel pintar lu {score}%.\n{comment}",
+  "targetTemplate": "🧠 Cek Pintar\nLevel pintar @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Otak lu lagi airplane mode kayaknya.",
+        "Brain cell lu lagi pada cuti bersama."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Masih sering menang yakin daripada benar.",
+        "Logikanya ada, cuma suka telat masuk."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan nyambung kalau topiknya ga terlalu jauh.",
+        "Pinter dikit, cukup buat survive group chat."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Basic logic aman, ga bikin orang capek jelasin.",
+        "Udah bisa bedain fakta sama feeling, nice."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Smart enough buat ga gampang kena prank receh.",
+        "Otak lu normal dan cukup reliable."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Ini udah pinter, cuma kadang pura-pura bego biar santai.",
+        "Cepat nangkep, no need briefing dua kali."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Big brain vibes mulai kuat.",
+        "Lu tipe yang diem-diem ngerti semuanya."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Pinter banget, diskusi sama lu ga buang waktu.",
+        "Analisis lu tajam, kadang bikin orang kehabisan argumen."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Genius material, otak lu jarang buffering.",
+        "Lu bisa bikin hal ribet kelihatan gampang."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Otak lu premium subscription, literally overpowered.",
+        "Einstein juga mungkin ngajak lu brainstorming."
+      ]
+    }
+  ]
+}

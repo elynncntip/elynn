@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekkaya",
+  "aliases": [
+    "kaya",
+    "tajir"
+  ],
+  "description": "Cek seberapa tajir dan berduit lu atau member yang ditag",
+  "emoji": "💸",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Kaya",
+  "selfTemplate": "💸 Cek Kaya\nLevel tajir lu {score}%.\n{comment}",
+  "targetTemplate": "💸 Cek Kaya\nLevel tajir @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Dompet lu lagi mode hemat permanen.",
+        "Saldo sama lu kayak LDR, jarang ketemu."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Masih tim cek harga dulu sebelum checkout.",
+        "Financial freedom-nya masih jadi wishlist."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Ada duit, tapi cepat banget ghosting.",
+        "Lumayan aman buat jajan, belum buat flexing."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Cash flow mulai ngerti arah pulang.",
+        "Udah bisa traktir, asal jangan tiap hari."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Keuangan lu cukup healthy buat nongkrong tanpa drama.",
+        "Middle class vibes, stabil dan masih waras."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Tajirnya mulai kerasa, checkout ga terlalu deg-degan.",
+        "Dompet lu udah punya sedikit aura sultan."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Lu udah masuk fase harga bukan masalah utama.",
+        "Saldo lu lumayan bikin orang penasaran."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Rich vibes kuat, tinggal asetnya jangan cuma screenshot.",
+        "Lu tipe yang bilang santai padahal rekening aman."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Sultan detected, traktiran bukan ancaman buat lu.",
+        "Lu udah bisa bilang ambil aja tanpa cek harga."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Crazy rich energy, rekening lu punya gravitational pull.",
+        "Ini mah bukan tajir lagi, bank yang ngejar lu."
+      ]
+    }
+  ]
+}

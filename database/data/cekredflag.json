@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekredflag",
+  "aliases": [
+    "redflag",
+    "cekred"
+  ],
+  "description": "Cek seberapa red flag lu atau member yang ditag",
+  "emoji": "🚩",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Red Flag",
+  "selfTemplate": "🚩 Cek Red Flag\nLevel red flag lu {score}%.\n{comment}",
+  "targetTemplate": "🚩 Cek Red Flag\nLevel red flag @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Aman, lu lebih mirip green park daripada red flag.",
+        "Red flag nyaris ga kebaca."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada warning kecil, tapi belum urgent.",
+        "Cuma satu dua kebiasaan yang agak sus."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Sedikit complicated, masih bisa dikomunikasikan.",
+        "Ada flag kecil, belum perlu evakuasi."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Lumayan bikin mikir, tapi belum deal breaker.",
+        "Orang perlu baca terms and conditions lu."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Fifty-fifty, kadang sweet kadang bikin pusing.",
+        "Lu punya beberapa plot twist emosional."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Red flag mulai kelihatan dari kejauhan.",
+        "Lu butuh self-awareness upgrade dikit."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Warning cukup keras, jangan cuma bilang gw emang gini.",
+        "Orang yang deket sama lu butuh boundaries jelas."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Red flag besar, anginnya aja bisa lihat.",
+        "Lu menarik, tapi manual book-nya tebal."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Ini mah parade red flag, bestie.",
+        "Orang waras biasanya mulai mundur pelan-pelan."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Lu bukan red flag, lu satu negara bendera merah.",
+        "Emergency exit harus selalu tersedia dekat lu."
+      ]
+    }
+  ]
+}

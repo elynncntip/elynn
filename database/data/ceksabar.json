@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "ceksabar",
+  "aliases": [
+    "sabar",
+    "cekkesabaran"
+  ],
+  "description": "Cek tingkat kesabaran lu atau member yang ditag",
+  "emoji": "🧘",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Sabar",
+  "selfTemplate": "🧘 Cek Sabar\nLevel sabar lu {score}%.\n{comment}",
+  "targetTemplate": "🧘 Cek Sabar\nLevel sabar @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Lu kesenggol dikit aja kayaknya langsung meledak.",
+        "Sabar lu lagi offline total."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Toleransi lu tipis, antre bentar udah resah.",
+        "Masih gampang kepancing hal receh."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Kadang sabar, kadang emosinya express delivery.",
+        "Lu masih bisa nahan, cuma ga lama."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Cukup sabar buat situasi normal.",
+        "Emosi lu lumayan punya rem."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Sabar moderat, asal orang ga kelewatan.",
+        "Lu bisa chill walau kadang ngomel dalam hati."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Kesabaran lu cukup kuat dan reliable.",
+        "Lu jarang bereaksi sebelum mikir."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Sabar banget, orang rese aja masih lu toleransi.",
+        "Emotional control lu solid."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Lu bisa tenang di tengah chaos.",
+        "Kesabaran lu bikin orang lain malu sendiri."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Zen mode hampir permanen.",
+        "Lu susah dipancing, levelnya premium."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Sabar lu setara biksu final boss.",
+        "Dunia chaos pun lu masih bisa bilang santai."
+      ]
+    }
+  ]
+}

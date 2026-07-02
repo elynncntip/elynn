@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekganteng",
+  "aliases": [
+    "ganteng",
+    "cekgantengku"
+  ],
+  "description": "Cek persentase kegantengan lu atau member yang ditag",
+  "emoji": "😎",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Ganteng",
+  "selfTemplate": "😎 Cek Ganteng\nLevel ganteng lu {score}%.\n{comment}",
+  "targetTemplate": "😎 Cek Ganteng\nLevel ganteng @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Jujur ya, kamera depan aja masih mikir dua kali.",
+        "Masih loading gantengnya, tapi santai ada progress."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Lowkey belum kelihatan, mungkin lighting lu lagi bad mood.",
+        "Vibes gantengnya tipis, but not impossible."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Ada modal kok, cuma styling lu perlu diajak meeting.",
+        "Lumayan, tinggal upgrade rambut sama outfit dikit."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Udah mulai valid, ga bikin orang auto skip.",
+        "Gantengnya casual, aman buat nongkrong."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Not bad at all, aura anak coffee shop mulai keluar.",
+        "Cakepnya dapet, cuma belum bikin timeline chaos."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Oke ini udah handsome material, no debat.",
+        "Vibes lu udah bikin orang nengok dua kali."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Ganteng lu lumayan dangerous buat hati orang.",
+        "Main character energy mulai kelihatan banget."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Ini mah visualnya niat, ga sekadar numpang lewat.",
+        "Face card lu jarang decline, valid banget."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Ganteng parah, tinggal jangan sok cool aja.",
+        "Lu masuk ruangan, confidence orang lain auto turun."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Bro, ini bukan ganteng lagi, ini public disturbance.",
+        "Face card unlimited, literally ga ada obat."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekmager",
+  "aliases": [
+    "mager",
+    "cekmales"
+  ],
+  "description": "Cek tingkat kemageran lu atau member yang ditag",
+  "emoji": "🛋️",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Mager",
+  "selfTemplate": "🛋️ Cek Mager\nLevel mager lu {score}%.\n{comment}",
+  "targetTemplate": "🛋️ Cek Mager\nLevel mager @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Lu rajin banget, rebahan aja mungkin pakai jadwal.",
+        "Mager bukan bagian dari brand lu."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Kadang rebahan, tapi masih gampang diajak gerak.",
+        "Mager tipis, produktivitas masih aman."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Butuh sedikit motivasi buat bangun.",
+        "Lu mulai akrab sama tombol snooze."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Mager moderat, kalau ga penting lu skip.",
+        "Gerak kalau ada reward yang jelas."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Setengah hidup lu negosiasi sama kasur.",
+        "Produktif bisa, tapi harus mood dulu."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Lu sering bilang nanti dan nanti itu misterius.",
+        "Rebahan udah jadi lifestyle."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Mager tinggi, charger aja pengen disuruh mendekat.",
+        "Keluar kamar butuh business proposal."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Kasur lu udah kayak partner hidup.",
+        "Gerak lima meter terasa side quest."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Mager akut, remote jauh dikit langsung pasrah.",
+        "Lu bisa batal lapar karena males ambil makanan."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Lu founder dan CEO kaum rebahan.",
+        "Gravitasi punya pengaruh khusus ke badan lu."
+      ]
+    }
+  ]
+}

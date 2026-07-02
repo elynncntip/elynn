@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekgalau",
+  "aliases": [
+    "galau",
+    "ceksedih"
+  ],
+  "description": "Cek tingkat kegalauan lu atau member yang ditag",
+  "emoji": "🌧️",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Galau",
+  "selfTemplate": "🌧️ Cek Galau\nLevel galau lu {score}%.\n{comment}",
+  "targetTemplate": "🌧️ Cek Galau\nLevel galau @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Mood lu stabil, playlist sedih ga mempan.",
+        "Hati lu lagi clear sky."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada mendung kecil, tapi cepat lewat.",
+        "Galau tipis cuma karena overthinking receh."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Kadang kepikiran pas malam, normal lah.",
+        "Sedikit sendu tapi masih bisa ketawa."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Galau moderat, playlist mulai mencurigakan.",
+        "Lu sering bilang gapapa dengan nada yang ga gapapa."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Hati lu lagi buffering lumayan lama.",
+        "Story lu mulai punya makna tersembunyi."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Galau nyata, lagu random aja terasa personal.",
+        "Lu butuh tidur cukup dan stop stalking."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Overthinking lu udah kerja lembur.",
+        "Satu chat pendek bisa dianalisis tiga jam."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Galau berat, hujan dikit langsung cinematic.",
+        "Lu dan playlist sad songs udah official."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Hati lu masuk mode drama series 20 episode.",
+        "Semua quote terasa ditulis khusus buat lu."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Galau maksimal, awan aja kalah mendung.",
+        "Lu butuh healing beneran, bukan cuma repost quotes."
+      ]
+    }
+  ]
+}

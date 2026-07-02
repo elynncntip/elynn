@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "command": "cekimut",
+  "aliases": [
+    "imut",
+    "cute",
+    "cekcute"
+  ],
+  "description": "Cek tingkat keimutan lu atau member yang ditag",
+  "emoji": "🥺",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Imut",
+  "selfTemplate": "🥺 Cek Imut\nLevel imut lu {score}%.\n{comment}",
+  "targetTemplate": "🥺 Cek Imut\nLevel imut @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Imutnya belum kedetect, device gw aman kok.",
+        "Cute mode lu kayaknya belum diaktifin."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada dikit, tapi masih malu-malu keluar.",
+        "Imut tipis, jangan dipaksa nanti awkward."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan cute pas lagi diem.",
+        "Ada sisi gemes yang kadang nongol random."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Imut natural, ga perlu acting bayi.",
+        "Cute vibes lu cukup buat bikin orang senyum."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Gemes juga lu, apalagi kalau lagi bingung.",
+        "Level cute lu udah healthy."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Ini udah imut banget, tapi jangan jadi modus.",
+        "Orang bisa susah marah kalau liat muka lu."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Cute overload mulai bahaya.",
+        "Lu punya aura gemes yang bikin orang soft."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Imut parah, sticker WA aja kalah ekspresif.",
+        "Lu literally human plushie versi aktif."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Gemes maksimal, orang auto pengen cubit.",
+        "Cute privilege lu real banget."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Ini udah ilegal sih, terlalu imut buat publik.",
+        "Level cute lu bikin server hampir crash."
+      ]
+    }
+  ]
+}

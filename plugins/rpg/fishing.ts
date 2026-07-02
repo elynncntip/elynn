@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / FISHING ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { addResource, addItem } from '../../database/rpg.js'
+const sleep=(ms:number)=>new Promise(r=>setTimeout(r,ms))
+const FISH:any[]=[['ikan_kecil','Ikan Kecil',2,.62],['salmon','Salmon',4,.28],['ikan_emas','Ikan Emas',8,.08],['peti_tenggelam','Peti Tenggelam',1,.02]]
+const plugin:PluginDef={command:'fishing',aliases:['mancing'],description:'𝗺𝗲𝗺𝗮𝗻𝗰𝗶𝗻𝗴 𝗶𝗸𝗮𝗻 𝗱𝗮𝗻 𝗹𝗼𝗼𝘁 𝗹𝗮𝗻𝗴𝗸𝗮',emoji:'🎣',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),cd=2*60_000,rem=cd-(now-(u.lastFishing||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ɪᴋᴀɴ ᴋᴇᴍʙᴀʟɪ ᴅᴀʟᴀᴍ ${Math.ceil(rem/1000)} ᴅᴇᴛɪᴋ.`,ctx.msg);const sent=await ctx.sock.sendMessage(ctx.jid,{text:'🎣 ᴍᴇʟᴇᴍᴘᴀʀ ᴋᴀɪʟ...'},{quoted:ctx.msg});await sleep(800);await ctx.sock.sendMessage(ctx.jid,{text:'🌊 ᴘᴇʟᴀᴍᴘᴜɴɢ ʙᴇʀɢᴇʀᴀᴋ—ᴛᴀʀɪᴋ!',edit:sent.key});await sleep(800);let pick:any=FISH[0],roll=Math.random(),sum=0;for(const x of FISH){sum+=x[3];if(roll<=sum){pick=x;break}}const prof=Number(u.professions?.fishing||1),qty=pick[0]==='peti_tenggelam'?1:Number(pick[2])+Math.floor(prof/7);if(pick[0]==='peti_tenggelam')addItem(jid,'sunken_chest',1);else addResource(jid,'fish',qty);const professions={...(u.professions||{}),fishing:prof+1};await ctx.updateUser(jid,{lastFishing:now,professions});await ctx.addExp(jid,8+qty);await ctx.sock.sendMessage(ctx.jid,{text:`✅ ᴍᴇɴᴅᴀᴘᴀᴛ *${pick[1]}* ×${qty}\nꜰɪꜱʜɪɴɢ ʟᴠ.${professions.fishing}`,edit:sent.key})}}
+export default plugin

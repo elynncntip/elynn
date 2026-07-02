@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekjodoh",
+  "aliases": [
+    "jodoh",
+    "cekpasangan"
+  ],
+  "description": "Cek seberapa besar peluang jodoh lu atau member yang ditag",
+  "emoji": "💞",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Jodoh",
+  "selfTemplate": "💞 Cek Jodoh\nPeluang jodoh lu dekat {score}%.\n{comment}",
+  "targetTemplate": "💞 Cek Jodoh\nPeluang jodoh @{target} dekat {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Jodoh lu mungkin lagi nyasar jauh banget.",
+        "Timeline cinta lu masih blank page."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada sinyal, tapi masih satu bar.",
+        "Jodoh lu mungkin lagi sibuk upgrade diri."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Peluangnya ada, jangan cuma rebahan.",
+        "Mulai keluar rumah, algoritma jodoh butuh data."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Lumayan dekat, mungkin ada di circle kedua.",
+        "Coba lebih peka sama orang yang konsisten."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Fifty-fifty, cinta bisa datang dari arah random.",
+        "Semesta lagi nyusun pertemuan yang proper."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Peluang jodoh cukup tinggi, jangan tutup diri.",
+        "Ada orang yang mungkin udah notice lu."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Jodoh energy kuat, tinggal timing dan keberanian.",
+        "Seseorang di sekitar lu bisa jadi kandidat serius."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Dekat banget, mungkin lu aja yang masih denial.",
+        "Romance arc lu siap mulai kapan aja."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Jodoh lu udah di depan pintu, jangan pura-pura ga dengar.",
+        "Peluang hubungan serius lagi tinggi banget."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Cupid udah kerja overtime buat lu.",
+        "Jodoh lu literally tinggal tunggu scene pembuka."
+      ]
+    }
+  ]
+}

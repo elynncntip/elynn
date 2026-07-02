@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekkece",
+  "aliases": [
+    "kece",
+    "cekkeren"
+  ],
+  "description": "Cek seberapa kece dan keren lu atau member yang ditag",
+  "emoji": "🔥",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Kece",
+  "selfTemplate": "🔥 Cek Kece\nLevel kece lu {score}%.\n{comment}",
+  "targetTemplate": "🔥 Cek Kece\nLevel kece @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Vibes kece lu lagi unavailable.",
+        "Style lu butuh update, jangan skip patch."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Masih keliatan random, belum curated.",
+        "Kece tipis, kayak sinyal satu bar."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Ada potensi, cuma outfit lu kadang bikin plot twist.",
+        "Lumayan, tinggal lebih pede aja."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Kece versi aman, ga malu-maluin tongkrongan.",
+        "Style lu udah oke buat daily use."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Pretty cool, punya ciri khas sendiri.",
+        "Lu udah mulai kelihatan beda dari NPC."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Kece banget kalau lagi niat.",
+        "Aura cool lu lumayan konsisten."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Lu punya effortless cool yang susah ditiru.",
+        "Masuk tongkrongan langsung nambah aesthetic."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Kece parah, outfit dan attitude sinkron.",
+        "Main character fit lu jarang miss."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Ini mah trendsetter lokal, valid.",
+        "Lu ga ikut tren, tren yang ngikut lu."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Kece maksimal, fashion week harusnya undang lu.",
+        "Aura lu literally bikin ruangan naik kelas."
+      ]
+    }
+  ]
+}

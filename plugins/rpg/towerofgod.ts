@@ -1,0 +1,7 @@
+//---------------------[ PLUGIN: RPG / TOWEROFGOD ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+const sleep=(ms:number)=>new Promise(r=>setTimeout(r,ms))
+const plugin:PluginDef={command:'towerofgod',aliases:['tower'],description:'𝗺𝗲𝗻𝗮𝗸𝗹𝘂𝗸𝗸𝗮𝗻 𝗹𝗮𝗻𝘁𝗮𝗶 𝗺𝗲𝗻𝗮𝗿𝗮 𝘆𝗮𝗻𝗴 𝗺𝗮𝗸𝗶𝗻 𝘀𝘂𝗹𝗶𝘁',emoji:'🗼',category:'rpg',requiresRpgEnabled:true,
+async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),rem=15*60_000-(now-(u.lastTower||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ᴍᴇɴᴀʀᴀ ᴛᴇʀʙᴜᴋᴀ ʟᴀɢɪ ᴅᴀʟᴀᴍ ${Math.ceil(rem/60000)} ᴍᴇɴɪᴛ.`,ctx.msg);const floor=(u.towerFloor||0)+1,need=45+floor*18,power=(u.atk||10)+(u.def||5)+(u.level||1)*4+Math.random()*60,sent=await ctx.sock.sendMessage(ctx.jid,{text:`🗼 ᴍᴇᴍᴀꜱᴜᴋɪ ʟᴀɴᴛᴀɪ ${floor}...`},{quoted:ctx.msg});await sleep(900);await ctx.sock.sendMessage(ctx.jid,{text:`⚔️ ɢᴜᴀʀᴅɪᴀɴ ʟᴀɴᴛᴀɪ ${floor} ᴍᴇɴʏᴇʀᴀɴɢ...`,edit:sent.key});await sleep(900);const win=power>=need;await ctx.updateUser(jid,{lastTower:now});if(win){const exp=20+floor*5,gold=40+floor*12;await ctx.addExp(jid,exp);await ctx.addGold(jid,gold);await ctx.updateUser(jid,{towerFloor:floor});await ctx.sock.sendMessage(ctx.jid,{text:`🏆 ʟᴀɴᴛᴀɪ ${floor} ᴅɪᴛᴀᴋʟᴜᴋᴋᴀɴ\n+${exp} ᴇxᴘ · +${gold} ɢᴏʟᴅ`,edit:sent.key})}else{await ctx.sock.sendMessage(ctx.jid,{text:`💀 ɢᴀɢᴀʟ ᴅɪ ʟᴀɴᴛᴀɪ ${floor}\nᴛɪɴɢᴋᴀᴛᴋᴀɴ ᴀᴛᴋ/ᴅᴇꜰ ꜱᴇʙᴇʟᴜᴍ ᴍᴇɴᴄᴏʙᴀ ʟᴀɢɪ.`,edit:sent.key})}}}
+export default plugin

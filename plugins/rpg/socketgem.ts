@@ -1,0 +1,7 @@
+//---------------------[ PLUGIN: RPG / SOCKETGEM ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { removeItem } from '../../database/rpg.js'
+const GEMS:any={ruby:{atk:3,def:0,hp:0},sapphire:{atk:0,def:3,hp:0},emerald:{atk:0,def:0,hp:12}}
+const plugin:PluginDef={command:'socketgem',aliases:['pasanggem'],description:'𝗺𝗲𝗺𝗮𝘀𝗮𝗻𝗴 𝗴𝗲𝗺 𝗸𝗲 𝗲𝗾𝘂𝗶𝗽𝗺𝗲𝗻𝘁 𝗮𝗸𝘁𝗶𝗳',emoji:'💎',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),gemId=String(ctx.args[0]||'').toLowerCase(),gem=GEMS[gemId],slot=String(ctx.args[1]||'weapon').toLowerCase();if(!gem)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ɢᴇᴍ: ʀᴜʙʏ, ꜱᴀᴘᴘʜɪʀᴇ, ᴇᴍᴇʀᴀʟᴅ. ᴄᴏɴᴛᴏʜ \`${ctx.prefix}socketgem ruby weapon\`.`,ctx.msg);if(!u.equipment?.[slot])return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ꜱʟᴏᴛ ${slot} ᴋᴏꜱᴏɴɢ.`,ctx.msg);if((u.equipment.gems||[]).length>=3)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴍᴀᴋꜱɪᴍᴀʟ 3 ɢᴇᴍ ᴀᴋᴛɪꜰ.',ctx.msg);if(!removeItem(jid,`${gemId}_gem`,1))return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ᴛɪᴅᴀᴋ ᴘᴜɴʏᴀ ${gemId}_ɢᴇᴍ.`,ctx.msg);const equipment={...(u.equipment||{}),gems:[...(u.equipment?.gems||[]),gemId]};await ctx.updateUser(jid,{equipment,atk:Number(u.atk||10)+gem.atk,def:Number(u.def||5)+gem.def,maxHp:Number(u.maxHp||100)+gem.hp,hp:Number(u.hp||100)+gem.hp});return ctx.reply(ctx.sock,ctx.jid,`> 💎 ${gemId} ᴅɪᴘᴀꜱᴀɴɢ. ʙᴏɴᴜꜱ ᴀᴛᴋ +${gem.atk}, ᴅᴇꜰ +${gem.def}, ʜᴘ +${gem.hp}.`,ctx.msg)}}
+export default plugin

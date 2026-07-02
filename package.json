@@ -1,0 +1,54 @@
+{
+  "name": "elynn-wa-bot",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp bot elynn-baileys dengan konfigurasi modular di folder settings, menu command lengkap, dan startup Rust NAPI-RS",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node scripts/start.js",
+    "start:js": "node install-font.js && node index.js",
+    "dev": "node --watch index.js",
+    "check": "node scripts/check-project.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "benchmark:matcher": "node scripts/benchmark-matcher.js",
+    "native:ensure": "node scripts/ensure-native.js",
+    "native:status": "node scripts/native-status.js",
+    "native:rebuild": "node scripts/ensure-native.js --force --required",
+    "build:rust": "node scripts/ensure-native.js --force --required",
+    "setup:native-system": "sh scripts/bootstrap-native.sh",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.4",
+    "adm-zip": "latest",
+    "archiver": "latest",
+    "awesome-phonenumber": "^6.8.0",
+    "axios": "^1.7.0",
+    "canvas": "^2.11.2",
+    "chalk": "^5.3.0",
+    "cheerio": "^1.0.0",
+    "cloudflared": "^0.7.1",
+    "elynn-baileys": "latest",
+    "fluent-ffmpeg": "^2.1.3",
+    "form-data": "^4.0.0",
+    "got-scraping": "latest",
+    "moment-timezone": "^0.5.45",
+    "node-cache": "^5.1.2",
+    "pino": "^8.21.0",
+    "sharp": "^0.33.0",
+    "tsx": "^4.19.0",
+    "youtube-sr": "^4.3.12",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.2",
+    "prettier": "^3.6.0",
+    "@types/qrcode": "^1.5.5"
+  }
+}

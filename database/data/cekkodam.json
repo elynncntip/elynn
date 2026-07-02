@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "command": "cekkodam",
+  "aliases": [
+    "kodam",
+    "cekkhodam",
+    "khodam"
+  ],
+  "description": "Cek kodam random milik lu atau member yang ditag",
+  "emoji": "🧿",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "kodam",
+  "seedMode": "daily",
+  "title": "Cek Kodam",
+  "selfTemplate": "🧿 Cek Kodam\nKodam lu: {name}\nPower: {score}%\n{text}",
+  "targetTemplate": "🧿 Cek Kodam\nKodam @{target}: {name}\nPower: {score}%\n{text}",
+  "items": [
+    {
+      "name": "Macan Cisewu",
+      "powerMin": 82,
+      "powerMax": 100,
+      "text": "Auranya galak, tapi kalau lapar tetap cari gorengan."
+    },
+    {
+      "name": "Naga WiFi",
+      "powerMin": 75,
+      "powerMax": 99,
+      "text": "Kuat selama sinyal full, langsung lemes kalau satu bar."
+    },
+    {
+      "name": "Kucing Pajero",
+      "powerMin": 68,
+      "powerMax": 95,
+      "text": "Kelihatan santai, tapi vibes sultannya susah disembunyiin."
+    },
+    {
+      "name": "Ayam Geprek Sakti",
+      "powerMin": 55,
+      "powerMax": 88,
+      "text": "Makin pedas situasinya, makin keluar kekuatannya."
+    },
+    {
+      "name": "Lele Overthinking",
+      "powerMin": 35,
+      "powerMax": 77,
+      "text": "Diem di dasar, tapi pikirannya keliling dunia."
+    },
+    {
+      "name": "Tuyul Paylater",
+      "powerMin": 45,
+      "powerMax": 89,
+      "text": "Jago muncul pas tanggal muda dan hilang pas tagihan datang."
+    },
+    {
+      "name": "Harimau Senja",
+      "powerMin": 70,
+      "powerMax": 98,
+      "text": "Ganas di luar, playlist-nya tetap galau."
+    },
+    {
+      "name": "Buaya Setia",
+      "powerMin": 40,
+      "powerMax": 83,
+      "text": "Namanya mencurigakan, tapi katanya lagi mau berubah."
+    },
+    {
+      "name": "Elang Mager",
+      "powerMin": 50,
+      "powerMax": 90,
+      "text": "Bisa terbang tinggi, cuma lagi males bangun."
+    },
+    {
+      "name": "Pocong Skincare",
+      "powerMin": 60,
+      "powerMax": 94,
+      "text": "Walau sibuk lompat-lompat, glow up tetap nomor satu."
+    },
+    {
+      "name": "Kuntilanak Jaksel",
+      "powerMin": 65,
+      "powerMax": 96,
+      "text": "Nongol sambil bilang literally dan bikin semua orang merinding."
+    },
+    {
+      "name": "Genderuwo Gym",
+      "powerMin": 80,
+      "powerMax": 100,
+      "text": "Bulking dari zaman kerajaan, no debat soal power."
+    },
+    {
+      "name": "Ular Deadline",
+      "powerMin": 58,
+      "powerMax": 91,
+      "text": "Makin dekat tenggat, makin cepat geraknya."
+    },
+    {
+      "name": "Burung Flexing",
+      "powerMin": 48,
+      "powerMax": 87,
+      "text": "Suaranya kenceng kalau ada yang bisa dipamerin."
+    },
+    {
+      "name": "Bebek Crypto",
+      "powerMin": 30,
+      "powerMax": 99,
+      "text": "Kadang terbang ke bulan, kadang nyangkut di kolam."
+    },
+    {
+      "name": "Kerbau Healing",
+      "powerMin": 62,
+      "powerMax": 93,
+      "text": "Kuat kerja, tapi weekend harus cabut cari view."
+    },
+    {
+      "name": "Cicak Multiverse",
+      "powerMin": 52,
+      "powerMax": 92,
+      "text": "Jatuh dari tembok di timeline mana pun tetap santai."
+    },
+    {
+      "name": "Kambing Indie",
+      "powerMin": 47,
+      "powerMax": 86,
+      "text": "Vibesnya artsy, suaranya tetap bikin tetangga notice."
+    },
+    {
+      "name": "Semut CEO",
+      "powerMin": 72,
+      "powerMax": 97,
+      "text": "Kecil tapi organisasinya rapi dan ambisinya corporate."
+    },
+    {
+      "name": "Ikan Cupang Red Flag",
+      "powerMin": 44,
+      "powerMax": 89,
+      "text": "Cantik dilihat, tapi suka ngajak ribut pantulan sendiri."
+    },
+    {
+      "name": "Komodo Santuy",
+      "powerMin": 78,
+      "powerMax": 100,
+      "text": "Ga banyak gerak, tapi semua tetap respect."
+    },
+    {
+      "name": "Kelelawar Coffee Shop",
+      "powerMin": 57,
+      "powerMax": 90,
+      "text": "Aktif malam hari dan hidupnya disponsori espresso."
+    },
+    {
+      "name": "Monyet Content Creator",
+      "powerMin": 66,
+      "powerMax": 95,
+      "text": "Apa pun kejadian langsung kepikiran jadi konten."
+    },
+    {
+      "name": "Capybara Anti Drama",
+      "powerMin": 73,
+      "powerMax": 98,
+      "text": "Chaos sebesar apa pun dibalas dengan santai aja bro."
+    },
+    {
+      "name": "Serigala Silent Reader",
+      "powerMin": 69,
+      "powerMax": 96,
+      "text": "Tau semua drama grup, tapi jarang ikut nimbrung."
+    },
+    {
+      "name": "Kura-kura Fast Response",
+      "powerMin": 25,
+      "powerMax": 76,
+      "text": "Niatnya cepat, execution-nya butuh beberapa hari kerja."
+    },
+    {
+      "name": "Udang Main Character",
+      "powerMin": 59,
+      "powerMax": 91,
+      "text": "Jalan mundur pun tetap merasa scene ini tentang dia."
+    },
+    {
+      "name": "Gurita Multitasking",
+      "powerMin": 76,
+      "powerMax": 99,
+      "text": "Banyak tangan, banyak kerjaan, tetap ada yang kelupaan."
+    },
+    {
+      "name": "Merpati Ghosting",
+      "powerMin": 42,
+      "powerMax": 85,
+      "text": "Pergi jauh, baliknya pas butuh doang."
+    },
+    {
+      "name": "Rakun Thrifting",
+      "powerMin": 54,
+      "powerMax": 90,
+      "text": "Jago nemu barang bagus dari tempat yang ga disangka."
+    }
+  ]
+}

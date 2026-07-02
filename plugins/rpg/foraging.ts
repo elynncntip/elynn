@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: RPG / FORAGING ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { addItem, addResource } from '../../database/rpg.js'
+const plugin:PluginDef={command:'foraging',aliases:['gather'],description:'𝗺𝗲𝗻𝗴𝘂𝗺𝗽𝘂𝗹𝗸𝗮𝗻 𝗯𝗮𝗵𝗮𝗻 𝗹𝗶𝗮𝗿 𝗱𝗶 𝗮𝗹𝗮𝗺',emoji:'🧺',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),cd=2*60_000,rem=cd-(now-(u.lastForaging||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ᴀʀᴇᴀ ᴘᴜʟɪʜ ᴅᴀʟᴀᴍ ${Math.ceil(rem/1000)} ᴅᴇᴛɪᴋ.`,ctx.msg);const pool=[{name:'Berry Hutan',item:'wild_berry',qty:2+Math.floor(Math.random()*4)},{name:'Jamur Aman',item:'forest_mushroom',qty:1+Math.floor(Math.random()*3)},{name:'Serat Alam',item:'natural_fiber',qty:2+Math.floor(Math.random()*3)}],pick=pool[Math.floor(Math.random()*pool.length)],prof=Number(u.professions?.foraging||1);addItem(jid,pick.item,pick.qty);if(Math.random()<.2)addResource(jid,'herbs',1);await ctx.addExp(jid,7+pick.qty);await ctx.updateUser(jid,{lastForaging:now,professions:{...(u.professions||{}),foraging:prof+1}});return ctx.reply(ctx.sock,ctx.jid,`> 🧺 ᴍᴇɴᴅᴀᴘᴀᴛ *${pick.name}* ×${pick.qty}\n> ꜰᴏʀᴀɢɪɴɢ ʟᴠ.${prof+1}.`,ctx.msg)}}
+export default plugin

@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / CRAFTING ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+import { spendResource, addItem } from '../../database/rpg.js'
+const RECIPES:any={rope:{name:'Tali Serat',needs:{wood:2},item:'craft_rope',qty:1},campkit:{name:'Camp Kit',needs:{wood:5,ore:2},item:'camp_kit',qty:1},bait:{name:'Umpan Ikan',needs:{crops:2,meat:1},item:'fish_bait',qty:3}}
+const plugin:PluginDef={command:'crafting',aliases:['craft'],description:'𝗺𝗲𝗿𝗮𝗸𝗶𝘁 𝗶𝘁𝗲𝗺 𝗱𝗮𝗿𝗶 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲 𝗱𝗮𝘀𝗮𝗿',emoji:'🔨',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),key=String(ctx.args[0]||'').toLowerCase(),recipe=RECIPES[key];if(recipe){for(const [res,need] of Object.entries(recipe.needs) as any)if(Number(u.resources?.[res]||0)<need)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ʀᴇꜱᴏᴜʀᴄᴇ ᴋᴜʀᴀɴɢ: ${res} ʙᴜᴛᴜʜ ${need}.`,ctx.msg);for(const [res,need] of Object.entries(recipe.needs) as any)spendResource(jid,res,need);addItem(jid,recipe.item,recipe.qty);await ctx.addExp(jid,12);return ctx.reply(ctx.sock,ctx.jid,`> 🔨 ʙᴇʀʜᴀꜱɪʟ ᴍᴇᴍʙᴜᴀᴛ *${recipe.name}* ×${recipe.qty}.`,ctx.msg)}const btn=new Button(ctx.sock);btn.setTitle('🔨 𝗖𝗥𝗔𝗙𝗧𝗜𝗡𝗚').setBody(`ʀᴇꜱᴏᴜʀᴄᴇ: 🪵${u.resources?.wood||0} ⛏️${u.resources?.ore||0} 🌾${u.resources?.crops||0} 🥩${u.resources?.meat||0}`).setFooter(ctx.config.botName).addSelection('𝗣𝗶𝗹𝗶𝗵 𝗿𝗲𝘀𝗲𝗽').makeSection('𝗥𝗘𝗦𝗘𝗣 𝗗𝗔𝗦𝗔𝗥','𝗖𝗥𝗔𝗙𝗧');for(const [id,r] of Object.entries(RECIPES) as any)btn.makeRow('',r.name,Object.entries(r.needs).map(([k,v])=>`${k} ${v}`).join(' · '),`${ctx.prefix}crafting ${id}`);await btn.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

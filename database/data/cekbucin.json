@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekbucin",
+  "aliases": [
+    "bucin",
+    "cekbudakcinta"
+  ],
+  "description": "Cek seberapa bucin lu atau member yang ditag",
+  "emoji": "💘",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Bucin",
+  "selfTemplate": "💘 Cek Bucin\nLevel bucin lu {score}%.\n{comment}",
+  "targetTemplate": "💘 Cek Bucin\nLevel bucin @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Hati lu dingin, chat manis aja mental.",
+        "Bucin bukan bahasa utama lu."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Masih sok cuek, padahal notif dia dicek terus.",
+        "Bucin tipis tapi denial tebal."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Kadang bucin kalau mood dan sinyal mendukung.",
+        "Masih bisa mikir, walau mulai goyah."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Udah sering ngalah demi dia, suspicious.",
+        "Bucin moderat, belum sampai kehilangan arah."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Lu mulai prioritasin dia di atas jadwal sendiri.",
+        "Bucin healthy-ish, masih ada batas."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Ini udah bucin nyata, jangan bohong.",
+        "Satu chat dari dia bisa ubah mood seharian."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Lu udah jadi customer service pribadinya.",
+        "Bucin lu konsisten dan cukup mengkhawatirkan."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Harga diri mulai kalah sama kata kangen.",
+        "Lu literally siap antar jemput lintas kota."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Bucin akut, teman-teman lu udah menyerah nasehatin.",
+        "Dia bilang lompat, lu nanya setinggi apa."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Lu bukan bucin lagi, lu shareholder hubungan.",
+        "Seluruh hidup lu udah masuk agenda dia."
+      ]
+    }
+  ]
+}

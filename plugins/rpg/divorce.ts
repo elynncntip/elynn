@@ -1,0 +1,5 @@
+//---------------------[ PLUGIN: RPG / DIVORCE ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+const plugin:PluginDef={command:'divorce',aliases:['putuspartner'],description:'𝗺𝗲𝗻𝗴𝗮𝗸𝗵𝗶𝗿𝗶 𝗵𝘂𝗯𝘂𝗻𝗴𝗮𝗻 𝗽𝗮𝗿𝘁𝗻𝗲𝗿 𝗥𝗣𝗚',emoji:'💔',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid);if(!u.partner)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴋᴀᴍᴜ ᴛɪᴅᴀᴋ ᴍᴇᴍɪʟɪᴋɪ ᴘᴀʀᴛɴᴇʀ.',ctx.msg);const confirm=String(ctx.args[0]||'').toLowerCase();if(confirm!=='confirm')return ctx.reply(ctx.sock,ctx.jid,`> ⚠️ ᴋᴇᴛɪᴋ \`${ctx.prefix}divorce confirm\` ᴜɴᴛᴜᴋ ᴍᴇɴɢᴀᴋʜɪʀɪ ʜᴜʙᴜɴɢᴀɴ. ʙɪᴀʏᴀ 250 ɢᴏʟᴅ.`,ctx.msg);if((u.gold||0)<250)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ʙᴜᴛᴜʜ 250 ɢᴏʟᴅ.',ctx.msg);const other=String(u.partner);await ctx.addGold(jid,-250);await ctx.updateUser(jid,{partner:null,marriedAt:0});const partner=await ctx.getUser(other);if(partner.partner===jid)await ctx.updateUser(other,{partner:null,marriedAt:0});return ctx.reply(ctx.sock,ctx.jid,`> 💔 ʜᴜʙᴜɴɢᴀɴ ᴅᴇɴɢᴀɴ @${other.split('@')[0]} ᴛᴇʟᴀʜ ʙᴇʀᴀᴋʜɪʀ.`,ctx.msg,{mentions:[other]})}}
+export default plugin

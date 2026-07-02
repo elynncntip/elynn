@@ -1,0 +1,7 @@
+//---------------------[ PLUGIN: RPG / LUMBERJACK ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { addResource } from '../../database/rpg.js'
+const sleep=(ms:number)=>new Promise(r=>setTimeout(r,ms))
+const plugin:PluginDef={command:'lumberjack',aliases:['woodcut'],description:'𝗺𝗲𝗻𝗲𝗯𝗮𝗻𝗴 𝗸𝗮𝘆𝘂 𝘀𝗲𝗯𝗮𝗴𝗮𝗶 𝗯𝗮𝗵𝗮𝗻 𝗰𝗿𝗮𝗳𝘁𝗶𝗻𝗴',emoji:'🪓',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),now=Date.now(),cd=3*60_000,rem=cd-(now-(u.lastLumberjack||0));if(rem>0)return ctx.reply(ctx.sock,ctx.jid,`> ⏳ ʜᴜᴛᴀɴ ᴅᴀᴘᴀᴛ ᴅɪᴛᴇʙᴀɴɢ ʟᴀɢɪ ᴅᴀʟᴀᴍ ${Math.ceil(rem/1000)} ᴅᴇᴛɪᴋ.`,ctx.msg);const sent=await ctx.sock.sendMessage(ctx.jid,{text:'🪓 ᴍᴇᴍɪʟɪʜ ᴘᴏʜᴏɴ ʏᴀɴɢ ᴀᴍᴀɴ ᴅɪᴛᴇʙᴀɴɢ...'},{quoted:ctx.msg});await sleep(650);await ctx.sock.sendMessage(ctx.jid,{text:'🌲 ᴍᴇɴᴇʙᴀɴɢ ᴅᴀɴ ᴍᴇʀᴀᴘɪᴋᴀɴ ʙᴀᴛᴀɴɢ...',edit:sent.key});await sleep(650);const prof=Number(u.professions?.lumberjack||1),qty=3+Math.floor(Math.random()*5)+Math.floor(prof/6),bonus=Math.random()<.12?2:0,total=addResource(jid,'wood',qty+bonus),professions={...(u.professions||{}),lumberjack:prof+1};await ctx.updateUser(jid,{lastLumberjack:now,professions});await ctx.addExp(jid,7+qty);await ctx.sock.sendMessage(ctx.jid,{text:`✅ ᴋᴀʏᴜ ᴅɪᴘᴇʀᴏʟᴇʜ: *${qty+bonus}*${bonus?' (ʙᴏɴᴜꜱ ᴋᴜᴀʟɪᴛᴀꜱ)':''}\nᴋᴀʏᴜ ꜱᴇᴋᴀʀᴀɴɢ: *${total}* · ʟᴜᴍʙᴇʀᴊᴀᴄᴋ ʟᴠ.${professions.lumberjack}`,edit:sent.key})}}
+export default plugin

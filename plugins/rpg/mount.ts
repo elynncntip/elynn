@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: RPG / MOUNT ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+const plugin:PluginDef={command:'mount',aliases:['naikmount'],description:'𝗺𝗲𝗺𝗶𝗹𝗶𝗵 𝗺𝗼𝘂𝗻𝘁 𝗮𝗸𝘁𝗶𝗳 𝘂𝗻𝘁𝘂𝗸 𝗯𝗼𝗻𝘂𝘀 𝘁𝗿𝗮𝘃𝗲𝗹',emoji:'🐎',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),id=String(ctx.args[0]||'');if(id){const m=(u.stable||[]).find((x:any)=>x.id===id);if(!m)return ctx.reply(ctx.sock,ctx.jid,'> ⬣ ᴍᴏᴜɴᴛ ᴛɪᴅᴀᴋ ᴅɪᴛᴇᴍᴜᴋᴀɴ.',ctx.msg);await ctx.updateUser(jid,{activeMount:id});return ctx.reply(ctx.sock,ctx.jid,`> 🐎 ᴍᴇɴᴀɪᴋɪ *${m.name}*. ʙᴏɴᴜꜱ ᴛʀᴀᴠᴇʟ ${m.speed||10}%.`,ctx.msg)}if(!(u.stable||[]).length)return ctx.reply(ctx.sock,ctx.jid,`> 🐎 ꜱᴛᴀʙʟᴇ ᴋᴏꜱᴏɴɢ. ᴄᴇᴋ \`${ctx.prefix}stable buy\`.`,ctx.msg);const btn=new Button(ctx.sock);btn.setTitle('🐎 𝗣𝗜𝗟𝗜𝗛 𝗠𝗢𝗨𝗡𝗧').setBody(`ᴀᴋᴛɪꜰ: ${u.activeMount||'-'}`).setFooter(ctx.config.botName).addSelection('𝗠𝗼𝘂𝗻𝘁').makeSection('𝗦𝗧𝗔𝗕𝗟𝗘','𝗔𝗖𝗧𝗜𝗩𝗘');for(const m of u.stable)btn.makeRow('',m.name,`𝗦𝗽𝗲𝗲𝗱 ${m.speed}% · 𝗟𝘃.${m.level||1}`,`${ctx.prefix}mount ${m.id}`);await btn.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

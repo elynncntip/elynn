@@ -1,0 +1,8 @@
+//---------------------[ PLUGIN: RPG / COOK ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { Button } from '../../lib/rich.js'
+import { spendResource, addItem } from '../../database/rpg.js'
+const FOOD:any={grilled_fish:{name:'Grilled Fish',needs:{fish:3},heal:25},meat_stew:{name:'Meat Stew',needs:{meat:2,crops:2},heal:45},harvest_soup:{name:'Harvest Soup',needs:{crops:5,herbs:1},heal:35}}
+const plugin:PluginDef={command:'cook',aliases:['masak'],description:'𝗺𝗲𝗺𝗮𝘀𝗮𝗸 𝗺𝗮𝗸𝗮𝗻𝗮𝗻 𝗽𝗲𝗺𝘂𝗹𝗶𝗵 𝗛𝗣',emoji:'🍳',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),id=String(ctx.args[0]||'').toLowerCase(),f=FOOD[id];if(f){for(const [res,need] of Object.entries(f.needs) as any)if(Number(u.resources?.[res]||0)<need)return ctx.reply(ctx.sock,ctx.jid,`> ⬣ ${res} ᴋᴜʀᴀɴɢ; ʙᴜᴛᴜʜ ${need}.`,ctx.msg);for(const [res,need] of Object.entries(f.needs) as any)spendResource(jid,res,need);addItem(jid,id,1,{heal:f.heal});const lv=Number(u.professions?.cooking||1);await ctx.updateUser(jid,{professions:{...(u.professions||{}),cooking:lv+1}});return ctx.reply(ctx.sock,ctx.jid,`> 🍳 *${f.name}* ꜱᴇʟᴇꜱᴀɪ. ᴇꜰᴇᴋ ʜᴇᴀʟ ${f.heal} ʜᴘ.`,ctx.msg)}const btn=new Button(ctx.sock);btn.setTitle('🍳 𝗖𝗢𝗢𝗞𝗜𝗡𝗚').setBody(`ꜰɪꜱʜ ${u.resources?.fish||0} · ᴍᴇᴀᴛ ${u.resources?.meat||0} · ᴄʀᴏᴘꜱ ${u.resources?.crops||0}`).setFooter(ctx.config.botName).addSelection('𝗠𝗲𝗻𝘂 𝗺𝗮𝘀𝗮𝗸𝗮𝗻').makeSection('𝗗𝗔𝗣𝗨𝗥','𝗠𝗔𝗦𝗔𝗞');for(const [key,x] of Object.entries(FOOD) as any)btn.makeRow('',x.name,`${Object.entries(x.needs).map(([k,v])=>`${k} ${v}`).join(' · ')} · 𝗵𝗲𝗮𝗹 ${x.heal}`,`${ctx.prefix}cook ${key}`);await btn.send(ctx.jid,{quoted:ctx.msg})}}
+export default plugin

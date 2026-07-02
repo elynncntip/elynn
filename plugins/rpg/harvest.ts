@@ -1,0 +1,6 @@
+//---------------------[ PLUGIN: RPG / HARVEST ] -----------------------\\
+
+import type { PluginDef, PluginCtx } from '../../src/pluginTypes.ts'
+import { addResource } from '../../database/rpg.js'
+const plugin:PluginDef={command:'harvest',aliases:['panen'],description:'𝗺𝗲𝗺𝗮𝗻𝗲𝗻 𝘀𝗲𝗺𝘂𝗮 𝘁𝗮𝗻𝗮𝗺𝗮𝗻 𝘆𝗮𝗻𝗴 𝗺𝗮𝘁𝗮𝗻𝗴',emoji:'🌾',category:'rpg',requiresRpgEnabled:true,async run(ctx:PluginCtx){const jid=await ctx.normalizeLid(ctx.sender),u=await ctx.getUser(jid),farm={plots:3,planted:[],harvests:0,...(u.farm||{})},ready=farm.planted.filter((p:any)=>Number(p.readyAt)<=Date.now()),waiting=farm.planted.filter((p:any)=>Number(p.readyAt)>Date.now());if(!ready.length){const soon=farm.planted.length?Math.max(1,Math.ceil((Math.min(...farm.planted.map((p:any)=>p.readyAt))-Date.now())/60000)):0;return ctx.reply(ctx.sock,ctx.jid,soon?`> ⏳ ʙᴇʟᴜᴍ ᴍᴀᴛᴀɴɢ. ꜱᴇᴋɪᴛᴀʀ ${soon} ᴍᴇɴɪᴛ ʟᴀɢɪ.`:'> ⬣ ʙᴇʟᴜᴍ ᴀᴅᴀ ᴛᴀɴᴀᴍᴀɴ; ɢᴜɴᴀᴋᴀɴ `.planting`.',ctx.msg)}const qty=ready.reduce((n:number,p:any)=>n+Number(p.yield||1),0),total=addResource(jid,'crops',qty);farm.planted=waiting;farm.harvests=Number(farm.harvests||0)+ready.length;await ctx.addExp(jid,qty*2);await ctx.updateUser(jid,{farm});return ctx.reply(ctx.sock,ctx.jid,`> 🌾 ᴘᴀɴᴇɴ *${ready.length} ᴘʟᴏᴛ* ᴍᴇɴɢʜᴀꜱɪʟᴋᴀɴ *${qty} ᴄʀᴏᴘꜱ*.\n> ᴛᴏᴛᴀʟ ᴄʀᴏᴘꜱ: ${total}.`,ctx.msg)}}
+export default plugin

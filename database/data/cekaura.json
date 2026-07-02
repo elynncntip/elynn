@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "command": "cekaura",
+  "aliases": [
+    "aura",
+    "cekauramu"
+  ],
+  "description": "Cek sekuat apa aura lu atau member yang ditag",
+  "emoji": "🔮",
+  "category": "fun",
+  "categoryLabel": "𝗙𝗨𝗡",
+  "categoryEmoji": "🎉",
+  "cooldown": 2,
+  "mode": "rate",
+  "seedMode": "daily",
+  "title": "Cek Aura",
+  "selfTemplate": "🔮 Cek Aura\nKekuatan aura lu {score}%.\n{comment}",
+  "targetTemplate": "🔮 Cek Aura\nKekuatan aura @{target} {score}%.\n{comment}",
+  "ranges": [
+    {
+      "min": 0,
+      "max": 9,
+      "comments": [
+        "Aura lu lagi mode stealth, nyaris ga kebaca.",
+        "Presence lu kayak notifikasi yang dimute."
+      ]
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "comments": [
+        "Ada aura kecil, tapi ketutup rasa malu.",
+        "Vibes lu masih pelan banget."
+      ]
+    },
+    {
+      "min": 20,
+      "max": 29,
+      "comments": [
+        "Lumayan berasa kalau orang fokus.",
+        "Presence lu mulai punya warna."
+      ]
+    },
+    {
+      "min": 30,
+      "max": 39,
+      "comments": [
+        "Aura lu cukup bikin orang sadar pas lu datang.",
+        "Vibesnya clean dan ga ganggu."
+      ]
+    },
+    {
+      "min": 40,
+      "max": 49,
+      "comments": [
+        "Presence lu stabil, ga perlu banyak gaya.",
+        "Ada karakter yang bikin lu gampang diingat."
+      ]
+    },
+    {
+      "min": 50,
+      "max": 59,
+      "comments": [
+        "Aura lu mulai dominan di ruangan.",
+        "Orang bisa ngerasain energy lu tanpa dijelasin."
+      ]
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "comments": [
+        "Strong presence, lu susah jadi background character.",
+        "Aura lu punya signature sendiri."
+      ]
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "comments": [
+        "Masuk ruangan langsung kerasa beda.",
+        "Main character energy lu valid banget."
+      ]
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "comments": [
+        "Aura lu intense, orang auto notice.",
+        "Presence level premium, susah diabaikan."
+      ]
+    },
+    {
+      "min": 90,
+      "max": 100,
+      "comments": [
+        "Aura lu terlalu kuat, lampu ruangan jadi aksesoris.",
+        "Lu literally punya gravitational vibe."
+      ]
+    }
+  ]
+}
